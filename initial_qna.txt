@@ -1,0 +1,22 @@
+1. 
+ - intermediate
+ - Yes
+
+2. 
+ - yes a neural network aggregates the embeddings to provide a final output after multiple aggregations while modifying the dimensions of the embeddings
+ - Yes I have trained YOLOv8 model and simple classifiers and prediction models using sci kit learn
+ - i dont exactly know what a transformer is
+
+3. 
+ - Yes I have heard and read about node embeddings
+ - i have somewhat knowledge about it. It basically means whether 2 embeddings point in the same direction
+ - I have not
+
+4. 
+ - Yes
+ - i think context window is the area which contains the context
+ - yes when some models are trained on historical data only and not real time or current data then i got a wrong answer
+
+5. 
+ - Yes i have heard about retreival augmented generation. Its bonus over LLMs is that it finds the particular words/chunks from our context and provides it to the LLM for better answers
+ - I have not yet
