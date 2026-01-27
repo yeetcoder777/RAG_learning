@@ -1,0 +1,3 @@
+1. the trade off is that when we are using small chunks we can keep the context more precise by giving to the point chunks but opn the other hand we also share less amount of context when choosing say top k chunks
+2. we choose to overlap so that we can smoothly give the context along with the context ahead and behind of the selected chunks
+3. for an faq document i would choose chunk by sentence since an answer an be found in a sentence in an faq doc while for novel we can use chunk by paragraphs to give more amount of context of the story

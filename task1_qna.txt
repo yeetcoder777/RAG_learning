@@ -1,0 +1,3 @@
+1. sentence 4 and 5 are the most similar ones as both of them say about programming and the programming language python
+2. no
+3. the embeddings capture that which sentences are most similar to each other semantically

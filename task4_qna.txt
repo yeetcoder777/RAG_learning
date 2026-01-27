@@ -1,0 +1,3 @@
+1. When i asked about javascript it was still able to answer as the gemini api has the knowledge about javascript even if it is not given context
+2. when i changed top_k to 1 it did not change its answer as the context was not about javascript at all
+3. if the chunks were single sentenced instead of paragraphs i think the short answer will still be answered correctly as the context will be enough but not enough to give big answers
